@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0>
+<title>Food Order Management</title>
+<link href="https://cdn.jsdeliver.net/npm/bootstrap@5.3.3/dist/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body class="mt-5">
+<h2 class="mb-4">Food Order Management System</h2>
+
+<form id="orderForm">
+<div class="mb-3">
+<input
+type="text"
+id="customerName"
+class="form-control"
+placeholder="CustomerName"
+required>
+
+</div>
+<div class="mb-3">
+<input
+type=number"
+id="quantity"
+class="form-control"
+placeholder="Quantity"
+required>
+
+</div>
+<div class="mb-3">
+<input
+type=number"
+id="price"
+class="form-control"
+placeholder="Price"
+required>
+
+</div>
+<div class="mb-3">
+<select 
+id="status"
+class="form-control">
+<option value="PLACED">PLACED</option>
+<option value="PREPARING">PREPARING</option>
+<option value="DELIVERED">DELIVERED</option>
+</select>
+
+</div>
+<h4 id="totalBox">
+Total : Rs0 </h4>
+
+<button 
+type="submit"
+class="btn btn-primary mt-3">Save Order</button>
+</form>
+
+<hr>
+<h3>Orders</h3>
+<table class="table table-bordered">
+<thead class="table-dark">
+<tr>
+<th>ID</th>
+<th>Customer Name</th>
+<th>Order Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="tableBody">
+</tbody>
+</table>
+<script src="js/app.js"></script>
+</body>
+
+</html>
